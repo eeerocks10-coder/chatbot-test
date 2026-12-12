@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ page.title }}</title><style>body{font:18px system-ui;max-width:38rem;margin:4rem auto;padding:0 1.5rem}a{color:#235b52}</style></head>
+<body>
+{{ content }}
+{% if page.wbb_fixture == 'maple' %}{% include wbb-maple.html %}{% endif %}
+{% if page.wbb_fixture == 'cedar' %}{% include wbb-cedar.html %}{% endif %}
+</body>
+</html>
